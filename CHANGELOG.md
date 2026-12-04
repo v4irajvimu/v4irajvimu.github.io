@@ -1,3 +1,10 @@
+## [1.27.1](https://github.com/v4irajvimu/v4irajvimu.github.io/compare/v1.27.0...v1.27.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* update featured status for certificates ([45f6fd9](https://github.com/v4irajvimu/v4irajvimu.github.io/commit/45f6fd96b85173795a3728a426b1983b565c162c))
+
 # [1.27.0](https://github.com/v4irajvimu/v4irajvimu.github.io/compare/v1.26.0...v1.27.0) (2026-12-04)
 
 
