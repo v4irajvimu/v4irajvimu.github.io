@@ -1,3 +1,10 @@
+# [1.27.0](https://github.com/v4irajvimu/v4irajvimu.github.io/compare/v1.26.0...v1.27.0) (2026-12-04)
+
+
+### Features
+
+* add virtusa ai native engineer cert ([46ac1ff](https://github.com/v4irajvimu/v4irajvimu.github.io/commit/46ac1ffbd69ab83829d090ea1524ab55ac397905))
+
 # [1.26.0](https://github.com/v4irajvimu/v4irajvimu.github.io/compare/v1.25.0...v1.26.0) (2026-10-07)
 
 
