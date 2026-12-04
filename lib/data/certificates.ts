@@ -15,7 +15,7 @@ const certificatesData: Certificate[] = [
       "/images/certificates/ai-native-engineer-training-certificate-vimukthi-jayasinghe.png",
     provider: "virtusa",
     skills: ["AI Native", "Gen AI", "Claude Code", "Agentic Development"],
-    featured: false,
+    featured: true,
   },
   {
     id: "introduction-to-agent-skills-anthropic",
@@ -96,7 +96,7 @@ const certificatesData: Certificate[] = [
     image: "/images/certificates/gen-ai-assisted-engineer-virtusa.png",
     provider: "virtusa",
     skills: ["Copilot", "LLM", "AWS Bedrock", "Cursor", "Gemini"],
-    featured: true,
+    featured: false,
   },
   {
     id: "python-essentials-linkedin-learning",
