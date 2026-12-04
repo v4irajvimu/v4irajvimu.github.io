@@ -6,6 +6,18 @@ import { Certificate } from "../types";
  */
 const certificatesData: Certificate[] = [
   {
+    id: "ai-native-engineer-training-virtusa",
+    title: "AI Native Engineer Training Program",
+    issuer: "Virtusa",
+    completedDate: "2026-12-04",
+    credentialUrl: "https://www.virtusa.com/",
+    image:
+      "/images/certificates/ai-native-engineer-training-certificate-vimukthi-jayasinghe.png",
+    provider: "virtusa",
+    skills: ["AI Native", "Gen AI", "Claude Code", "Agentic Development"],
+    featured: false,
+  },
+  {
     id: "introduction-to-agent-skills-anthropic",
     title: "Introduction to agent skills",
     issuer: "Anthropic Education",
